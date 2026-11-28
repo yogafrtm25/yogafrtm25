@@ -39,7 +39,6 @@
 
 ### $ connect
 
-<a href="https://yogafrtm25.github.io/"><img src="https://img.shields.io/badge/Portfolio-00c853?style=for-the-badge&logo=githubpages&logoColor=000000&labelColor=000000" alt="Portfolio" /></a>
 <a href="https://github.com/yogafrtm25"><img src="https://img.shields.io/badge/GitHub-00c853?style=for-the-badge&logo=github&logoColor=000000&labelColor=000000" alt="GitHub" /></a>
 <a href="mailto:agoykeren123@gmail.com"><img src="https://img.shields.io/badge/Email-00c853?style=for-the-badge&logo=gmail&logoColor=000000&labelColor=000000" alt="Email" /></a>
 

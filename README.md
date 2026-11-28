@@ -7,7 +7,6 @@
 <img src="https://img.shields.io/badge/Role-Web%20Developer-00c853?style=flat-square&labelColor=000000&logo=codesandbox&logoColor=00ff41" alt="Role" />
 <img src="https://img.shields.io/badge/Location-Indonesia-00c853?style=flat-square&labelColor=000000&logo=googlemaps&logoColor=00ff41" alt="Location" />
 <img src="https://img.shields.io/github/followers/yogafrtm25?style=flat-square&logo=github&logoColor=00ff41&labelColor=000000&color=00c853&label=Followers" alt="Followers" />
-<img src="https://komarev.com/ping/?username=yogafrtm25&label=Profile%20Views&color=00c853&style=flat-square" alt="Profile Views" />
 
 <br/><br/>
 
